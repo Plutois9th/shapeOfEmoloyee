@@ -8,7 +8,11 @@ public class Main {
         dev.work();
 
 
+        Shape circle = new Circle();
+        Shape rectangle = new Rectangle();
 
+        circle.draw();
+        rectangle.draw();
 
     }
 }
